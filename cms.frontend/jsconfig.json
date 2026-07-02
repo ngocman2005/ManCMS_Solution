@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@assets/*": ["../assets/*"],
+      "@components/*": ["components/*"],
+      "@services/*": ["services/*"],
+      "@pages/*": ["pages/*"],
+      "@api/*": ["api/*"],
+      "@context/*": ["context/*"],
+      "@home/*": ["home/*"],
+      "@shop/*": ["shop/*"],
+      "@checkout/*": ["checkout/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,59 @@
+/* Header Styles */
+.site-header {
+  border-bottom: 1px solid var(--gray-medium);
+}
+
+.brand-title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: var(--dark-color);
+  line-height: 1.1;
+}
+
+.brand-tagline {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--gray-dark);
+  margin-top: 3px !important;
+}
+
+.hover-text-primary:hover {
+  color: var(--primary-color) !important;
+  cursor: pointer;
+}
+
+.cart-badge-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.cart-badge-container:hover {
+  transform: scale(1.1);
+}
+
+.cart-badge-count {
+  font-size: 10px;
+  padding: 4px 6px;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  top: -2px !important;
+  right: -5px !important;
+}
+
+.gap-4 {
+  gap: 1.5rem;
+}
+
+.gap-3 {
+  gap: 1rem;
+}

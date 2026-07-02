@@ -1,0 +1,13 @@
+/* Footer Styles */
+.hover-text-primary-light:hover {
+  color: var(--primary-color) !important;
+  transition: color 0.2s ease;
+}
+
+footer p {
+  margin-bottom: 0.75rem;
+}
+
+footer a {
+  font-size: 14px;
+}

@@ -1,0 +1,22 @@
+/* Product Card and List Styles */
+.transition-card {
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.transition-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.transition-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  color: var(--dark-color);
+  font-size: 15px;
+}
+
+.card-title:hover {
+  color: var(--primary-color);
+}

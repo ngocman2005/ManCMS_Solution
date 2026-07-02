@@ -1,0 +1,203 @@
+/* Global Styles & Utilities */
+
+/* Comic Strip sidebar on the far left */
+.comic-layout {
+  display: flex;
+  min-vh: 100vh;
+  position: relative;
+}
+
+.comic-sidebar {
+  width: var(--comic-sidebar-width);
+  background-color: #13262f;
+  background-image: url('https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=300&auto=format&fit=crop'); /* comic texture pattern */
+  background-size: cover;
+  background-blend-mode: multiply;
+  opacity: 0.85;
+  border-right: 2px solid var(--dark-color);
+  flex-shrink: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .comic-sidebar {
+    display: none;
+  }
+  .main-content-wrapper {
+    margin-left: 0 !important;
+  }
+}
+
+.main-content-wrapper {
+  margin-left: var(--comic-sidebar-width);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #fff;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--dark-color);
+}
+
+/* Custom premium buttons */
+.btn-smash {
+  background-color: var(--dark-color);
+  color: #fff;
+  border: 2px solid var(--dark-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 24px;
+  transition: all 0.3s ease;
+  border-radius: 0px; /* sharp square edge as in mockup */
+}
+
+.btn-smash:hover {
+  background-color: transparent;
+  color: var(--dark-color);
+  text-decoration: none;
+}
+
+.btn-smash-light {
+  background-color: #fff;
+  color: var(--dark-color);
+  border: 2px solid #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 28px;
+  transition: all 0.3s ease;
+  border-radius: 0px;
+}
+
+.btn-smash-light:hover {
+  background-color: transparent;
+  color: #fff;
+  border-color: #fff;
+  text-decoration: none;
+}
+
+/* Micro-animations & hover transitions */
+.transition-card {
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+}
+
+.transition-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+}
+
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-3px);
+}
+
+/* Slanted Divider / Polygon section styles */
+.hero-container {
+  height: 480px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--primary-color);
+  display: flex;
+}
+
+.hero-left {
+  flex: 1.2;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 2;
+  color: #fff;
+}
+
+.hero-right-container {
+  flex: 1;
+  position: relative;
+  height: 100%;
+}
+
+.hero-right-slant {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 120%;
+  height: 100%;
+  background-color: #ffffff;
+  transform: skewX(-12deg);
+  transform-origin: top right;
+  box-shadow: -15px 0 30px rgba(0,0,0,0.1);
+  z-index: 1;
+}
+
+.hero-right-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding-left: 40px;
+}
+
+/* Book Covers Overlapping */
+.floating-book-card {
+  width: 170px;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  border: 1px solid rgba(0,0,0,0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+}
+
+.floating-book-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.floating-book-card:nth-child(1) {
+  transform: rotate(-4deg) translateY(-20px);
+}
+
+.floating-book-card:nth-child(2) {
+  transform: rotate(5deg) translateY(20px);
+}
+
+.floating-book-card:hover {
+  transform: scale(1.1) rotate(0deg) translateY(0px) !important;
+  z-index: 10;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-fade {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
